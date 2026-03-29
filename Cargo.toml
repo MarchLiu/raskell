@@ -1,0 +1,16 @@
+[package]
+name = "raskell"
+version = "0.3.0"
+authors = ["Mars Liu <mars.liu@outlook.com>"]
+edition = "2024"
+rust-version = "1.85.0"
+license = "MIT"
+description = "A parser combinator library ported from Haskell's Parsec"
+readme = "README.md"
+homepage = "https://github.com/MarchLiu/raskell"
+repository = "https://github.com/MarchLiu/raskell"
+keywords = ["parsec", "combinators", "parser"]
+categories = ["parsing"]
+
+[dependencies]
+
